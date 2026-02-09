@@ -1,0 +1,55 @@
+.ball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  background-color: rgb(26, 26, 159);
+}
+
+.flex_mama {
+  display: flex;
+  flex-direction: column;
+}
+
+.result {
+  font-size: 24px;
+  color: #cac9ff;
+}
+
+.seven {
+  font-size: 72px;
+  color: #ffffff;
+}
+
+.of {
+  font-size: 18px;
+  color: #cac9ff;
+}
+
+.oof {
+  display: flex;
+  margin-top: -80px;
+}
+
+.sevene {
+  display: flex;
+  margin-top: -70px;
+}
+
+.great {
+  font-size: 32px;
+  color: #ffffff;
+  margin-left: 55px;
+}
+
+.text {
+  font-size: 18px;
+  color: #cac9ff;
+}
+.resulta {
+  display: flex;
+  margin-left: 40px;
+}

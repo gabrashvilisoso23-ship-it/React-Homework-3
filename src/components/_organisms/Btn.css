@@ -1,0 +1,20 @@
+.con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 288px;
+  height: 56px;
+  background-color: #303b59;
+  border-radius: 128px;
+  color: #ffffff;
+  font-size: 18px;
+  border: solid #303b59;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.con:hover {
+  background: blue;
+  border: solid blue;
+}

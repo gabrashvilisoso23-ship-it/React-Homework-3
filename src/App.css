@@ -1,0 +1,37 @@
+.red {
+  color: brown;
+}
+body {
+  display: flex;
+  justify-content: center;
+  background-color: #ecf2ff;
+  margin-top: 200px;
+}
+
+.main {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 736px;
+  height: 512px;
+  border-radius: 32px;
+}
+.blue {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 368px;
+  height: 512px;
+  background-color: blue;
+  border-radius: 32px;
+  margin-left: -55px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 100px;
+}
